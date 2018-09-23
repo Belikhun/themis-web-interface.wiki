@@ -4,6 +4,7 @@
     * Python 3.7 trở lên (chưa thử với 2.0 trở lên và  3.0 trở lên)
     * ```json``` package (```pip install json```)
     * ```requests``` package ([hướng dẫn](http://docs.python-requests.org/en/master/user/install/))
+	* ```colorama``` package (```pip install colorama```)
 * Chạy thử:
     1. Chắc chắn rằng máy chủ đang chạy bình thường
     2. Mở command prompt đối với windows hoặc bash đối với linux, sau đó đi tới tới thư mục ```apiexample``` (sử dụng lệnh ```cd```)
