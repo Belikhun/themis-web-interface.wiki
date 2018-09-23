@@ -52,6 +52,10 @@ Trong đó:
 | data            | Dữ liệu trả về          | array        |
 | runtime         | Thời gian thực thi      | int          |
 
+# Debugging
+
+[Insomnia](https://insomnia.rest/) là công cụ dùng để debug REST API với rất nhiều tính năng hay mà các công cụ debug khác không có.
+
 # Lưu ý
 
 ### Nếu library HTTP của bạn không hỗ trợ gửi cookie trong request
