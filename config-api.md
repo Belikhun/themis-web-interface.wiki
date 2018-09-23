@@ -1,11 +1,12 @@
 # /config - Thay đổi cài đặt hệ thống
 
-### **HTTP/1.1 GET** ```/api/config```
+## **HTTP/1.1 GET** ```/api/config```
 
 * *Permission*: ```everyone```
 * *Require Logged In*: ```false```
 
 ### Success 200:
+
 | Field                 | Type   | Description               |
 |-----------------------|--------|---------------------------|
 | contest.name          | string | Tên kì thi                |
@@ -64,12 +65,13 @@
 }
 ```
 
-### **HTTP/1.1 POST** ```/api/config```
+## **HTTP/1.1 POST** ```/api/config```
 
 * *Permission*: ```admin```
 * *Require Logged In*: ```true```
 
 ### Parameter:
+
 | Field                 | Method | Type   | Description                 | Required  |
 |-----------------------|--------|--------|-----------------------------|-----------|
 | contest.name          | POST   | string | Tên kì thi                  |           |

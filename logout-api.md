@@ -1,11 +1,12 @@
 # /logout - Đăng xuất khỏi tài khoản
 
-### **HTTP/1.1 POST** ```/api/logout```
+## **HTTP/1.1 POST** ```/api/logout```
 
 * *Permission*: ```everyone```
 * *Require Logged In*: ```true```
 
 ### Parameter:
+
 | Field | Method | Type   | Description   | Required |
 |-------|--------|--------|---------------|----------|
 | token | POST   | string | API Token     | *        |

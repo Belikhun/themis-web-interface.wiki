@@ -1,16 +1,18 @@
 # /info - Lấy thông tin tài khoản
 
-### **HTTP/1.1 GET** ```/api/info```
+## **HTTP/1.1 GET** ```/api/info```
 
 * *Permission*: ```everyone```
 * *Require Logged In*: ```false```
 
 ### Parameter:
+
 | Field | Method | Type   | Description   | Required |
 |-------|--------|--------|---------------|----------|
 | u     | GET    | string | Tên tài khoản | *        |
 
 ### Success 200:
+
 | Field    | Type   | Description       |
 |----------|--------|-------------------|
 | id       | string | ID Tài khoản      |

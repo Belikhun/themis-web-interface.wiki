@@ -1,11 +1,12 @@
 # /test/timer - Lấy thông tin thời gian của kì thi
 
-### **HTTP/1.1 GET** ```/api/test/timer```
+## **HTTP/1.1 GET** ```/api/test/timer```
 
 * *Permission*: ```everyone```
 * *Require Logged In*: ```false```
 
 ### Success 200:
+
 | Field    | Type   | Description              |
 |----------|--------|--------------------------|
 | time     | int    | Thời gian (giây)         |

@@ -1,11 +1,12 @@
 # /test/viewlog - Xem tệp nhật ký
 
-### **HTTP/1.1 GET** ```/api/test/viewlog```
+## **HTTP/1.1 GET** ```/api/test/viewlog```
 
 * *Permission*: ```everyone```
 * *Require Logged In*: ```true```
 
 ### Parameter:
+
 | Field | Method | Type   | Description   | Required |
 |-------|--------|--------|---------------|----------|
 | f     | GET    | string | Tên tệp       | *        |

@@ -1,12 +1,13 @@
 # /edit - Thay đổi thông tin tài khoản
 
-### **HTTP/1.1 POST** ```/api/edit```
+## **HTTP/1.1 POST** ```/api/edit```
 
 * *Permission*: ```everyone```
 * *Require Logged In*: ```true```
 * *Require Enabled*: ```true```
 
 ### Parameter:
+
 | Field | Method | Type   | Description     | Required |
 |-------|--------|--------|-----------------|----------|
 | n     | POST   | string | Tên             |          |
@@ -14,10 +15,6 @@
 | np    | POST   | string | Mật khẩu mới    | * (nếu có ```p```) |
 | rnp   | POST   | string | Nhập lại mk mới | * (nếu có ```p```) |
 | token | POST   | string | API Token       | *        |
-
-### Success 200:
-| Field    | Type   | Description       |
-|----------|--------|-------------------|
 
 ### Example:
 

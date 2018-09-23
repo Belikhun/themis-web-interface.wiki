@@ -1,17 +1,19 @@
 # /test/rank - Lấy dữ liệu bảng xếp hạng
 
-### **HTTP/1.1 POST** ```/api/test/rank```
+## **HTTP/1.1 POST** ```/api/test/rank```
 
 * *Permission*: ```everyone```
 * *Require Logged In*: ```false```
 
 ### Success 200:
+
 | Field    | Type   | Description       |
 |----------|--------|-------------------|
 | list     | array  | Danh sách bài     |
 | rank     | array  | Dữ liệu xếp hạng  |
 
 #### rank:
+
 | Field    | Type   | Description       |
 |----------|--------|-------------------|
 | list     | array  | Danh sách bài     |

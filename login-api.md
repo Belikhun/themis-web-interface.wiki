@@ -1,17 +1,19 @@
 # /login - Đăng nhập vào tài khoản
 
-### **HTTP/1.1 POST** ```/api/login```
+## **HTTP/1.1 POST** ```/api/login```
 
 * *Permission*: ```everyone```
 * *Require Logged In*: ```false```
 
 ### Parameter:
+
 | Field | Method | Type   | Description   | Required |
 |-------|--------|--------|---------------|----------|
 | u     | POST   | string | Tên đăng nhập | *        |
 | p     | POST   | string | Mật khẩu      | *        |
 
 ### Success 200:
+
 | Field    | Type   | Description       |
 |----------|--------|-------------------|
 | token    | string | API Token         |

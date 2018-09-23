@@ -1,18 +1,20 @@
 # /avt/change - Thay đổi hình đại diện
 
-### **HTTP/1.1 POST** ```/api/avt/change```
+## **HTTP/1.1 POST** ```/api/avt/change```
 
 * *Permission*: ```everyone```
 * *Require Logged In*: ```true```
 * *Require Enabled*: ```true```
 
 ### Parameter:
+
 | Field | Method | Type   | Description   | Required |
 |-------|--------|--------|---------------|----------|
 | file  | POST   | image  | new avt       | *        |
 | token | POST   | string | API Token     | *        |
 
 ### Success 200:
+
 | Field    | Type   | Description          |
 |----------|--------|----------------------|
 | src      | string | Avatar URL           |

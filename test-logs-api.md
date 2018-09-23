@@ -1,11 +1,12 @@
 # /test/logs - Lấy danh sách nhật ký
 
-### **HTTP/1.1 GET** ```/api/test/logs```
+## **HTTP/1.1 GET** ```/api/test/logs```
 
 * *Permission*: ```everyone```
 * *Require Logged In*: ```true```
 
 ### Success 200:
+
 | Field    | Type   | Description                  |
 |----------|--------|------------------------------|
 | queues   | array  | Danh sách bài trong hàng chờ |
@@ -18,7 +19,7 @@
 {
     "code": 0,
     "status": 200,
-    "description": "Th\u00e0nh c\u00f4ng!",
+    "description": "Thành công!",
     "user": "admin",
     "data": {
         "queues": [{
