@@ -42,6 +42,7 @@ Ví dụ về dữ liệu trả về của ```/api/info```:
 ```
 
 Trong đó:
+
 | Tên             | Mô tả                   | Kiểu dữ liệu |
 |-----------------|-------------------------|--------------|
 | code            | Mã trả về (return code) | int          |
