@@ -1,0 +1,53 @@
+# Danh sách mã trả về của API
+
+| code | description        |
+|------|--------------------|
+| -1   | unknown error      |
+| 0    | success            |
+
+### 00x: request
+| code | description            |
+|------|------------------------|
+| 01   | missing required query |
+| 02   | missing required form  |
+| 03   | variable type mismatch |
+| 04   | missing token          |
+| 05   | wrong token            |
+| 06   | error                  |
+
+### 01x: login
+| code | description            |
+|------|------------------------|
+| 11   | not logged in          |
+| 12   | already logged in      |
+| 13   | wrong username         |
+| 14   | wrong password         |
+| 15   | new password and retype new password doesnt match |
+
+### 02x: feature
+| code | description            |
+|------|------------------------|
+| 21   | edit info disabled     |
+| 22   | file submit disabled   |
+| 23   | view log disabled      |
+
+### 03x: permission
+| code | description            |
+|------|------------------------|
+| 31   | access denied          |
+
+### 04x: file
+| code | description            |
+|------|------------------------|
+| 41   | no file selected       |
+| 42   | file too large         |
+| 43   | file not accepted      |
+| 44   | file not found         |
+
+### 10x: info
+| code | description            |
+|------|------------------------|
+| 101  | unlimited time         |
+| 102  | no action taken        |
+| 103  | not in time            |
+| 104  | time is up             |
