@@ -7,12 +7,12 @@
 
 ### Success 200:
 
-| Field    | Type   | Description              |
-|----------|--------|--------------------------|
-| time     | int    | Thời gian (giây)         |
-| during   | int    | Thời gian làm bài (giây) |
-| offset   | int    | Thời gian bù (giây)      |
-| stage    | int    | Giai đoạn hiện tại       |
+| Field  | Type | Description              |
+| ------ | ---- | ------------------------ |
+| time   | int  | Thời gian (giây)         |
+| during | int  | Thời gian làm bài (giây) |
+| offset | int  | Thời gian bù (giây)      |
+| stage  | int  | Giai đoạn hiện tại       |
 
 - stage:
     - 0: Không có giới hạn thời gian làm bài (khi thời gian làm bài <= 0)

@@ -7,25 +7,25 @@
 
 ### Success 200:
 
-| Field                 | Type   | Description               |
-|-----------------------|--------|---------------------------|
-| contest.name          | string | Tên kì thi                |
-| contest.description   | string | Session ID                |
-| uploaddir             | string | Thư mục nộp bài           |
-| time.zone             | string | Khu vực                   |
-| time.begin.seconds    | int    | Thời gian bắt đầu (giây)  |
-| time.begin.minutes    | int    | Thời gian bắt đầu (phút)  |
-| time.begin.hours      | int    | Thời gian bắt đầu (giờ)   |
-| time.begin.days       | int    | Thời gian bắt đầu (ngày)  |
-| time.begin.months     | int    | Thời gian bắt đầu (tháng) |
-| time.begin.years      | int    | Thời gian bắt đầu (năm)   |
-| time.begin.times      | int    | Thời gian bắt đầu (giây) (tính từ 1/1/1970 00:00:00 GMT) |
-| time.during           | int    | Thời gian làm bài         |
-| time.offset           | int    | Thời gian bù              |
-| publish               | bool   | Công bố kết quả chấm      |
-| submit                | bool   | Cho phép nộp bài          |
-| editinfo              | bool   | Cho phép thay đổi thông tin |
-| viewlog               | bool   | Cho phép xem tệp nhật ký  |
+| Field               | Type   | Description                                              |
+| ------------------- | ------ | -------------------------------------------------------- |
+| contest.name        | string | Tên kì thi                                               |
+| contest.description | string | Session ID                                               |
+| uploaddir           | string | Thư mục nộp bài                                          |
+| time.zone           | string | Khu vực                                                  |
+| time.begin.seconds  | int    | Thời gian bắt đầu (giây)                                 |
+| time.begin.minutes  | int    | Thời gian bắt đầu (phút)                                 |
+| time.begin.hours    | int    | Thời gian bắt đầu (giờ)                                  |
+| time.begin.days     | int    | Thời gian bắt đầu (ngày)                                 |
+| time.begin.months   | int    | Thời gian bắt đầu (tháng)                                |
+| time.begin.years    | int    | Thời gian bắt đầu (năm)                                  |
+| time.begin.times    | int    | Thời gian bắt đầu (giây) (tính từ 1/1/1970 00:00:00 GMT) |
+| time.during         | int    | Thời gian làm bài                                        |
+| time.offset         | int    | Thời gian bù                                             |
+| publish             | bool   | Công bố kết quả chấm                                     |
+| submit              | bool   | Cho phép nộp bài                                         |
+| editinfo            | bool   | Cho phép thay đổi thông tin                              |
+| viewlog             | bool   | Cho phép xem tệp nhật ký                                 |
 
 ### Example:
 
@@ -72,26 +72,26 @@
 
 ### Parameter:
 
-| Field                 | Method | Type   | Description                 | Required  |
-|-----------------------|--------|--------|-----------------------------|-----------|
-| contest.name          | POST   | string | Tên kì thi                  |           |
-| contest.description   | POST   | string | Session ID                  |           |
-| uploaddir             | POST   | string | Thư mục nộp bài             |           |
-| time.zone             | POST   | string | Khu vực                     |           |
-| time.begin.seconds    | POST   | int    | Thời gian bắt đầu (giây)    |           |
-| time.begin.minutes    | POST   | int    | Thời gian bắt đầu (phút)    |           |
-| time.begin.hours      | POST   | int    | Thời gian bắt đầu (giờ)     |           |
-| time.begin.days       | POST   | int    | Thời gian bắt đầu (ngày)    |           |
-| time.begin.months     | POST   | int    | Thời gian bắt đầu (tháng)   |           |
-| time.begin.years      | POST   | int    | Thời gian bắt đầu (năm)     |           |
-| time.begin.times      | POST   | int    | Thời gian bắt đầu (giây) (tính từ 1/1/1970 00:00:00 GMT) |
-| time.during           | POST   | int    | Thời gian làm bài           |           |
-| time.offset           | POST   | int    | Thời gian bù                |           |
-| publish               | POST   | bool   | Công bố kết quả chấm        |           |
-| submit                | POST   | bool   | Cho phép nộp bài            |           |
-| editinfo              | POST   | bool   | Cho phép thay đổi thông tin |           |
-| viewlog               | POST   | bool   | Cho phép xem tệp nhật ký    |           |
-| token                 | POST   | string | API Token                   | *         |
+| Field               | Method | Type   | Description                                              | Required |
+| ------------------- | ------ | ------ | -------------------------------------------------------- | -------- |
+| contest.name        | POST   | string | Tên kì thi                                               |          |
+| contest.description | POST   | string | Session ID                                               |          |
+| uploaddir           | POST   | string | Thư mục nộp bài                                          |          |
+| time.zone           | POST   | string | Khu vực                                                  |          |
+| time.begin.seconds  | POST   | int    | Thời gian bắt đầu (giây)                                 |          |
+| time.begin.minutes  | POST   | int    | Thời gian bắt đầu (phút)                                 |          |
+| time.begin.hours    | POST   | int    | Thời gian bắt đầu (giờ)                                  |          |
+| time.begin.days     | POST   | int    | Thời gian bắt đầu (ngày)                                 |          |
+| time.begin.months   | POST   | int    | Thời gian bắt đầu (tháng)                                |          |
+| time.begin.years    | POST   | int    | Thời gian bắt đầu (năm)                                  |          |
+| time.begin.times    | POST   | int    | Thời gian bắt đầu (giây) (tính từ 1/1/1970 00:00:00 GMT) |
+| time.during         | POST   | int    | Thời gian làm bài                                        |          |
+| time.offset         | POST   | int    | Thời gian bù                                             |          |
+| publish             | POST   | bool   | Công bố kết quả chấm                                     |          |
+| submit              | POST   | bool   | Cho phép nộp bài                                         |          |
+| editinfo            | POST   | bool   | Cho phép thay đổi thông tin                              |          |
+| viewlog             | POST   | bool   | Cho phép xem tệp nhật ký                                 |          |
+| token               | POST   | string | API Token                                                | *        |
 - Lưu ý: có thể dùng ```_``` thay cho ```.``` (VD: ```time_begin_seconds```)
 
 ### Example:

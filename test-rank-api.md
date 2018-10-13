@@ -7,19 +7,19 @@
 
 ### Success 200:
 
-| Field    | Type   | Description       |
-|----------|--------|-------------------|
-| list     | array  | Danh sách bài     |
-| rank     | array  | Dữ liệu xếp hạng  |
+| Field | Type  | Description      |
+| ----- | ----- | ---------------- |
+| list  | array | Danh sách bài    |
+| rank  | array | Dữ liệu xếp hạng |
 
 #### rank:
 
-| Field    | Type   | Description       |
-|----------|--------|-------------------|
-| list     | array  | Danh sách bài     |
-| username | string | Tên người dùng    |
-| name     | string | Tên               |
-| total    | int    | Tổng điểm         |
+| Field    | Type   | Description    |
+| -------- | ------ | -------------- |
+| list     | array  | Danh sách bài  |
+| username | string | Tên người dùng |
+| name     | string | Tên            |
+| total    | int    | Tổng điểm      |
 
 ### Example:
 

@@ -8,13 +8,13 @@
 
 ### Parameter:
 
-| Field | Method | Type   | Description     | Required |
-|-------|--------|--------|-----------------|----------|
-| n     | POST   | string | Tên             |          |
-| p     | POST   | string | Mật khẩu        |          |
+| Field | Method | Type   | Description     | Required           |
+| ----- | ------ | ------ | --------------- | ------------------ |
+| n     | POST   | string | Tên             |                    |
+| p     | POST   | string | Mật khẩu        |                    |
 | np    | POST   | string | Mật khẩu mới    | * (nếu có ```p```) |
 | rnp   | POST   | string | Nhập lại mk mới | * (nếu có ```p```) |
-| token | POST   | string | API Token       | *        |
+| token | POST   | string | API Token       | *                  |
 
 ### Example:
 

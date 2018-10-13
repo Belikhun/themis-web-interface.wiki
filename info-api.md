@@ -8,16 +8,16 @@
 ### Parameter:
 
 | Field | Method | Type   | Description   | Required |
-|-------|--------|--------|---------------|----------|
+| ----- | ------ | ------ | ------------- | -------- |
 | u     | GET    | string | Tên tài khoản | *        |
 
 ### Success 200:
 
-| Field    | Type   | Description       |
-|----------|--------|-------------------|
-| id       | string | ID Tài khoản      |
-| username | string | Tên tài khoản     |
-| name     | string | Tên               |
+| Field    | Type   | Description   |
+| -------- | ------ | ------------- |
+| id       | string | ID Tài khoản  |
+| username | string | Tên tài khoản |
+| name     | string | Tên           |
 
 ### Example:
 

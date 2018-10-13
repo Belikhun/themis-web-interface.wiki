@@ -7,9 +7,9 @@
 
 ### Parameter:
 
-| Field | Method | Type   | Description   | Required |
-|-------|--------|--------|---------------|----------|
-| token | POST   | string | API Token     | *        |
+| Field | Method | Type   | Description | Required |
+| ----- | ------ | ------ | ----------- | -------- |
+| token | POST   | string | API Token   | *        |
 
 ### Example:
 ```json

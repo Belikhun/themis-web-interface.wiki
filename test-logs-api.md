@@ -7,11 +7,11 @@
 
 ### Success 200:
 
-| Field    | Type   | Description                  |
-|----------|--------|------------------------------|
-| queues   | array  | Danh sách bài trong hàng chờ |
-| judging  | array  | Danh sách bài đang chấm      |
-| logs     | array  | Danh sách đã chấm xong       |
+| Field   | Type  | Description                  |
+| ------- | ----- | ---------------------------- |
+| queues  | array | Danh sách bài trong hàng chờ |
+| judging | array | Danh sách bài đang chấm      |
+| logs    | array | Danh sách đã chấm xong       |
 
 ### Example:
 

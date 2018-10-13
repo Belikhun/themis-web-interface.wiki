@@ -9,10 +9,10 @@
 
 ### Parameter:
 
-| Field | Method | Type   | Description   | Required |
-|-------|--------|--------|---------------|----------|
-| file  | POST   | text   | Tệp tải lên   | *        |
-| token | POST   | string | API Token     | *        |
+| Field | Method | Type   | Description | Required |
+| ----- | ------ | ------ | ----------- | -------- |
+| file  | POST   | text   | Tệp tải lên | *        |
+| token | POST   | string | API Token   | *        |
 
 ### Success 200:
 
@@ -20,10 +20,10 @@ Tải tệp lên thành công.
 
 ### 400 Bad request (return code: ```42```):
 
-| Field    | Type   | Description            |
-|----------|--------|------------------------|
-| file     | int    | Kích thước tệp tải lên |
-| max      | int    | Kích thước tối đa      | 
+| Field | Type | Description            |
+| ----- | ---- | ---------------------- |
+| file  | int  | Kích thước tệp tải lên |
+| max   | int  | Kích thước tối đa      |
 
 ### Example:
 

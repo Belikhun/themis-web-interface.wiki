@@ -13,7 +13,7 @@ Hoặc ```git clone``` repository [này](https://github.com/belivipro9x99/themis
 
 ## API Document
 
-### Phiên bản API hiện tại là: 0.3.3
+### Phiên bản API hiện tại là: 0.3.4
 
 * [Getting started](https://github.com/belivipro9x99/themis-web-interface/wiki/Getting-Started-with-API)
 * [API Return code](https://github.com/belivipro9x99/themis-web-interface/wiki/api-return-code)
@@ -30,12 +30,12 @@ Hoặc ```git clone``` repository [này](https://github.com/belivipro9x99/themis
         * [upload](https://github.com/belivipro9x99/themis-web-interface/wiki/test-upload-api)
         * [viewlog](https://github.com/belivipro9x99/themis-web-interface/wiki/test-viewlog-api)
         * problems
-            * add
-            * edit
-            * get
-            * image
-            * list
-            * remove
+            * [add](https://github.com/belivipro9x99/themis-web-interface/wiki/test-problems-add-api)
+            * [edit](https://github.com/belivipro9x99/themis-web-interface/wiki/test-problems-edit-api)
+            * [get](https://github.com/belivipro9x99/themis-web-interface/wiki/test-problems-get-api)
+            * [image](https://github.com/belivipro9x99/themis-web-interface/wiki/test-problems-image-api)
+            * [list](https://github.com/belivipro9x99/themis-web-interface/wiki/test-problems-list-api)
+            * [remove](https://github.com/belivipro9x99/themis-web-interface/wiki/test-problems-remove-api)
     * avt
         * [get](https://github.com/belivipro9x99/themis-web-interface/wiki/avt-get-api)
         * [change](https://github.com/belivipro9x99/themis-web-interface/wiki/avt-change-api)

@@ -8,16 +8,16 @@
 
 ### Parameter:
 
-| Field | Method | Type   | Description   | Required |
-|-------|--------|--------|---------------|----------|
-| file  | POST   | image  | new avt       | *        |
-| token | POST   | string | API Token     | *        |
+| Field | Method | Type   | Description | Required |
+| ----- | ------ | ------ | ----------- | -------- |
+| file  | POST   | image  | new avt     | *        |
+| token | POST   | string | API Token   | *        |
 
 ### Success 200:
 
-| Field    | Type   | Description          |
-|----------|--------|----------------------|
-| src      | string | Avatar URL           |
+| Field | Type   | Description |
+| ----- | ------ | ----------- |
+| src   | string | Avatar URL  |
 
 ### Example:
 

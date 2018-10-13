@@ -44,14 +44,14 @@ Ví dụ về dữ liệu trả về của ```/api/info```:
 
 Trong đó:
 
-| Tên             | Mô tả                   | Kiểu dữ liệu |
-|-----------------|-------------------------|--------------|
-| code            | Mã trả về (return code) | int          |
-| status          | [HTTP Status Code](https://httpstatuses.com/) | int |
-| description     | Mô tả                   | string       |
-| user            | Tên người dùng hiện tại | string       |
-| data            | Dữ liệu trả về          | array        |
-| runtime         | Thời gian thực thi      | int          |
+| Tên         | Mô tả                                         | Kiểu dữ liệu |
+| ----------- | --------------------------------------------- | ------------ |
+| code        | Mã trả về (return code)                       | int          |
+| status      | [HTTP Status Code](https://httpstatuses.com/) | int          |
+| description | Mô tả                                         | string       |
+| user        | Tên người dùng hiện tại                       | string       |
+| data        | Dữ liệu trả về                                | array        |
+| runtime     | Thời gian thực thi                            | int          |
 
 # Debugging
 

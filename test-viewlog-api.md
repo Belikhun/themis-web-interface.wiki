@@ -7,9 +7,9 @@
 
 ### Parameter:
 
-| Field | Method | Type   | Description   | Required |
-|-------|--------|--------|---------------|----------|
-| f     | GET    | string | Tên tệp       | *        |
+| Field | Method | Type   | Description | Required |
+| ----- | ------ | ------ | ----------- | -------- |
+| f     | GET    | string | Tên tệp     | *        |
 
 ### Success 200:
 

@@ -8,14 +8,14 @@
 ### Parameter:
 
 | Field | Method | Type   | Description   | Required |
-|-------|--------|--------|---------------|----------|
+| ----- | ------ | ------ | ------------- | -------- |
 | u     | POST   | string | Tên đăng nhập | *        |
 | p     | POST   | string | Mật khẩu      | *        |
 
 ### Success 200:
 
 | Field    | Type   | Description       |
-|----------|--------|-------------------|
+| -------- | ------ | ----------------- |
 | token    | string | API Token         |
 | sessid   | string | Session ID        |
 | redirect | string | Redirect Location |

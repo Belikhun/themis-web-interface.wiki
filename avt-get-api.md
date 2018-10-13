@@ -9,7 +9,7 @@
 ### Parameter:
 
 | Field | Method | Type   | Description   | Required |
-|-------|--------|--------|---------------|----------|
+| ----- | ------ | ------ | ------------- | -------- |
 | u     | GET    | string | Tên tài khoản | *        |
 
 ### Success 200:
