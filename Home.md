@@ -3,7 +3,7 @@
 
 ## Giới thiệu
 
-Themis Web Interface là giải pháp tổ chức các kì thi tin học giúp thí sinh có thể nộp bài thi của mình qua mạng LAN hoặc WAN.
+Themis Web Interface là một dự án mã nguồn mở, phi lợi nhuận với mục đích chính nhằm biến việc quản lí và tổ chức các buổi học lập trình, ôn tập và tổ chức kì thi trở nên dễ dàng hơn.
 
 ## Tải về
 
@@ -11,9 +11,13 @@ Bạn có thể tải trực tiếp phiên bản tích hợp sẵn UniServer ở
 
 Hoặc ```git clone``` repository [này](https://github.com/belivipro9x99/themis-webinterface) và thiết lập máy chủ riêng.
 
+## Hướng dẫn sử dụng
+
+*available soon*
+
 ## API Document
 
-### Phiên bản API hiện tại là: 0.3.4
+### Phiên bản API hiện tại là: 0.3.5
 
 * [Getting started](https://github.com/belivipro9x99/themis-web-interface/wiki/Getting-Started-with-API)
 * [API Return code](https://github.com/belivipro9x99/themis-web-interface/wiki/api-return-code)
