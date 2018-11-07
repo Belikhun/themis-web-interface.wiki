@@ -12,9 +12,9 @@
 | time   | int  | Thời gian (giây)         |
 | during | int  | Thời gian làm bài (giây) |
 | offset | int  | Thời gian bù (giây)      |
-| stage  | int  | Giai đoạn hiện tại       |
+| phase  | int  | Giai đoạn hiện tại       |
 
-- stage:
+- phase:
     - 0: Không có giới hạn thời gian làm bài (khi thời gian làm bài <= 0)
     - 1: ```time``` sẽ là thời gian còn lại trước khi bắt đầu kì thi
     - 2: ```time``` sẽ là thời gian làm bài còn lại trong kì thi
@@ -23,22 +23,22 @@
 
 ### Example:
 
-#### Stage 0
+#### phase 0
 ```json
 {
 	"code": 101,
 	"status": 200,
-	"description": "Unlimited Time.",
+	"description": "Not in contest mode.",
 	"user": null,
 	"data": {
 		"during": 0,
-		"stage": 0
+		"phase": 0
 	},
 	"runtime": 0.0013191699981689453
 }
 ```
 
-#### Stage 1
+#### phase 1
 ```json
 {
 	"code": 0,
@@ -49,13 +49,13 @@
 		"time": 6400,
 		"during": 7200,
 		"offset": 30,
-		"stage": 1
+		"phase": 1
 	},
 	"runtime": 0.0013191699981689453
 }
 ```
 
-#### Stage 2
+#### phase 2
 ```json
 {
 	"code": 0,
@@ -66,13 +66,13 @@
 		"time": 7118,
 		"during": 7200,
 		"offset": 30,
-		"stage": 2
+		"phase": 2
 	},
 	"runtime": 0.0013191699981689453
 }
 ```
 
-#### Stage 3
+#### phase 3
 ```json
 {
 	"code": 0,
@@ -83,13 +83,13 @@
 		"time": 28,
 		"during": 7200,
 		"offset": 30,
-		"stage": 3
+		"phase": 3
 	},
 	"runtime": 0.0013191699981689453
 }
 ```
 
-#### Stage 4
+#### phase 4
 ```json
 {
 	"code": 0,
@@ -100,7 +100,7 @@
 		"time": -12,
 		"during": 7200,
 		"offset": 30,
-		"stage": 4
+		"phase": 4
 	},
 	"runtime": 0.0013191699981689453
 }

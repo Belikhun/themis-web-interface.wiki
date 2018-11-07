@@ -15,7 +15,7 @@
 
 ## HTTP/1.1
 
-Tất cả dữ liệu truyền đều tuân theo ```Hypertext Transfer Protocol -- HTTP/1.1```
+Tất cả dữ liệu truyền đều sử dụng giao thức ```Hypertext Transfer Protocol -- HTTP/1.1```
 
 ## Access Token
 
@@ -53,7 +53,7 @@ Trong đó:
 | data        | Dữ liệu trả về                                | array        |
 | runtime     | Thời gian thực thi                            | int          |
 
-# Debugging
+# Debugging Tool
 
 [Insomnia](https://insomnia.rest/) là công cụ dùng để debug REST API với rất nhiều tính năng hay mà các công cụ debug khác không có.
 
