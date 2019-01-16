@@ -193,11 +193,13 @@ Hướng dẫn cách chuẩn bị một kì thi đã được nêu rõ tại tra
 Ta có đề bài:
 > Tính tổng một dãy số gồm n phần tử cho trước.<br>
 > Tên tệp: SUM.pas <br>
-> Test ví dụ: <br>
-> |  INP  |  OUT  |
-> |-------|-------|
-> | 3 <br> 1 2 3|6|
-> | 4 <br> 2 2 2 2 |8|
+>
+> Test ví dụ:
+
+> | INP            | OUT   |
+> |----------------|-------|
+> | 3 <br> 1 2 3   | 6     |
+> | 4 <br> 2 2 2 2 | 8     |
 
 #### Tạo test thủ công
 
