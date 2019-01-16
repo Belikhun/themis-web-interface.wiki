@@ -1,5 +1,5 @@
 * [Home](https://github.com/belivipro9x99/themis-web-interface/wiki)
-* [Hướng dẫn sử dụng](https://github.com/belivipro9x99/themis-web-interface/wiki/installation-config)
+* [Hướng dẫn sử dụng](https://github.com/belivipro9x99/themis-web-interface/wiki/installation-and-config)
 * API
     * [Bắt đầu](https://github.com/belivipro9x99/themis-web-interface/wiki/Getting-Started-with-API)
     * [Mã trả về của API](https://github.com/belivipro9x99/themis-web-interface/wiki/api-return-code)

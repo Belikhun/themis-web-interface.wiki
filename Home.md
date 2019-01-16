@@ -13,7 +13,7 @@ Hoặc ```git clone``` repository [này](https://github.com/belivipro9x99/themis
 
 ## Hướng dẫn sử dụng
 
-Hướng dẫn sử dụng hiện có tại [đây](https://github.com/belivipro9x99/themis-web-interface/wiki/installation-config)
+Hướng dẫn sử dụng hiện có tại [đây](https://github.com/belivipro9x99/themis-web-interface/wiki/installation-and-config)
 
 ## API Document
 
