@@ -7,6 +7,10 @@
 - [Cấu hình](#cấu-hình)
 - [Cách tạo Test](#cách-tạo-test)
 - [Nạp danh sách bài thi và Cấu hình bài thi](#nạp-danh-sách-bài-thi-và-cấu-hình-bài-thi)
+- [Cập nhật lên phiên bản mới](#cập-nhật-lên-phiên-bản-mới)
+
+
+*Lưu ý:* Đây là hướng dẫn cho phiên bản v0.3.7
 
 ---
 
@@ -159,7 +163,7 @@ Do phần mềm `Themis` hiện tại chỉ có cho hệ điều hành Windows n
 
 Bạn có thể thay đổi cấu hình, chỉnh sửa đề bài tại tab cài đặt dành cho admin
 
-<p align="center"><img  src="https://lh3.googleusercontent.com/SwNsmYDSPXzolROfxn_bHN3C8x1WrFBsTV6zJVNp_jMaHatnpymnHF4N5BXHgFK40qD7yI1342SLfpnMIzBAMiQGBV6sXinaJdS16rdYqq4sUmXawR2wtpDDFV-J4d8o4bOSGaGy8w=w2400"></p>
+<p align="center"><img  src="https://lh3.googleusercontent.com/mkP4cd5RY7rlNZks9pESf93_pnbDmtkpXHTDXQ8TtYIc0SjZy-2-PRYM8vNdNSB4ArPS7TB3-U6LIScCEg6cuzlGGXDFPnV-yZ4ECSoEUzzYjr9zl-Ldmnzt9Sv9c3Um82ocV59KoA=w2400"></p>
 
 * Yêu cầu: ID của tài khoản (không phải username) là ```admin```, nếu không sẽ không có quyền truy cập.
 
@@ -351,3 +355,7 @@ Lưu đoạn mã đó với tên `testgen.py` và chạy trong thư mục `Task/
   > Nhập giá trị vào `Thiết lập chung` sẽ áp dụng giá trị đó cho từng test.
 
   Sau khi cấu hình xong, nhấn vào nút `ghi nhận` để lưu lại thay đổi.
+
+## Cập nhật lên phiên bản mới
+
+*available soon*

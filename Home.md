@@ -5,6 +5,8 @@
 
 Themis Web Interface là một dự án mã nguồn mở, phi lợi nhuận với mục đích chính nhằm biến việc quản lí và tổ chức các buổi học lập trình, ôn tập và tổ chức kì thi trở nên dễ dàng hơn.
 
+> Phiên bản hiện tại là 0.3.7-release
+
 ## Tải về
 
 Bạn có thể tải trực tiếp phiên bản tích hợp sẵn UniServer ở phần [releases](https://github.com/belivipro9x99/themis-webinterface/releases/), sau đó giải nén tệp zip vừa tải về. Để khởi động máy chủ chạy tệp UniController.exe sau đó nhấn Start Apache.
@@ -17,7 +19,7 @@ Hướng dẫn sử dụng hiện có tại [đây](https://github.com/belivipro
 
 ## API Document
 
-### Phiên bản API hiện tại là: 0.3.5
+### Phiên bản API hiện tại là: 0.3.7
 
 * [Getting started](https://github.com/belivipro9x99/themis-web-interface/wiki/Getting-Started-with-API)
 * [API Return code](https://github.com/belivipro9x99/themis-web-interface/wiki/api-return-code)
@@ -27,6 +29,7 @@ Hướng dẫn sử dụng hiện có tại [đây](https://github.com/belivipro
     * [info](https://github.com/belivipro9x99/themis-web-interface/wiki/info-api)
     * [login](https://github.com/belivipro9x99/themis-web-interface/wiki/login-api)
     * [logout](https://github.com/belivipro9x99/themis-web-interface/wiki/logout-api)
+    * [status](https://github.com/belivipro9x99/themis-web-interface/wiki/status-api)
     * test
         * [logs](https://github.com/belivipro9x99/themis-web-interface/wiki/test-logs-api)
         * [rank](https://github.com/belivipro9x99/themis-web-interface/wiki/test-rank-api)
