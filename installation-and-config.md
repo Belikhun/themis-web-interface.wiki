@@ -22,7 +22,7 @@ Bạn có thể tải trực tiếp bản có tích hợp sẵn UniServer tại 
 
 Sau khi tải xong, giải nén tệp vừa tải thành một thư mục và đặt ở vị trí tùy ý
 
-### Các hệ điều hành khác:
+### Linux:
 
 - Yêu cầu:
   - Git
@@ -51,7 +51,7 @@ Mở trình duyệt bất kì và đi đến `localhost:80` để kiểm tra, n�
 
 Để dừng máy chủ, nháy đúp chuột vào icon chữ `U` nền xanh trên thanh biểu tượng, chọn `Stop Apache`.
 
-### Các hệ điều hành khác:
+### Linux:
 
 Tiến hành cài đặt Apache và PHP bằng câu lệnh:
 
@@ -153,7 +153,7 @@ Khởi động phần mềm chấm `Themis`, đi tới `Thiết lập môi trư�
 
 <p align="center"><img  src="https://lh3.googleusercontent.com/jOBQI8Q6upBp_IPDtblRkgyfOOoxtD9Cyc0oVN-Im0OeV4Yi6JP6Ac0VzLDwCXYADmGabULBV_q1XS51qdNQkKQar5eOj_iN3W9hrxuk_jQPfxAaqp9FBk_CfAXe26kNc8BxYQfiRQ=w2400"></p>
 
-### Các hệ điều hành khác:
+### Linux:
 
 Do phần mềm `Themis` hiện tại chỉ có cho hệ điều hành Windows nên bạn bắt buộc phải sử dụng một số windows emulator như `wine` hoặc sử dụng 1 máy tính khác chạy Windows (sử dụng `samba` để 2 máy có thể trao đổi tệp tin với nhau)
 
