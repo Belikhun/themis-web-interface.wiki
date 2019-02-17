@@ -155,7 +155,7 @@ Khởi động phần mềm chấm `Themis`, đi tới `Thiết lập môi trư�
 
 ### Linux:
 
-Do phần mềm `Themis` hiện tại chỉ có cho hệ điều hành Windows nên bạn bắt buộc phải sử dụng một số windows emulator như `wine` hoặc sử dụng 1 máy tính khác chạy Windows (sử dụng `samba` để 2 máy có thể trao đổi tệp tin với nhau)
+Do phần mềm `Themis` hiện tại chỉ có cho hệ điều hành Windows nên bạn bắt buộc phải sử dụng `wine` hoặc sử dụng 1 máy tính khác chạy Windows (sử dụng `samba` để 2 máy có thể trao đổi tệp tin với nhau)
 
 ## Cấu hình
 
