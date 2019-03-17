@@ -7,10 +7,11 @@
 - [Cấu hình](#cấu-hình)
 - [Cách tạo Test](#cách-tạo-test)
 - [Nạp danh sách bài thi và Cấu hình bài thi](#nạp-danh-sách-bài-thi-và-cấu-hình-bài-thi)
+- [Thêm tệp vào thư mục Public](#thêm-tập-vào-thư-mục-public)
 - [Cập nhật lên phiên bản mới](#cập-nhật-lên-phiên-bản-mới)
 
 
-*Lưu ý:* Đây là hướng dẫn cho phiên bản v0.3.7
+*Lưu ý:* Đây là hướng dẫn cho phiên bản 0.4.0-prerelease
 
 ---
 
@@ -18,7 +19,7 @@
 
 ### Windows:
 
-Bạn có thể tải trực tiếp bản có tích hợp sẵn UniServer tại [đây](https://github.com/belivipro9x99/themis-webinterface/releases/) (tệp có tên `themis-web-interface_v0.x.x-release`)
+Bạn có thể tải trực tiếp bản có tích hợp sẵn UniServer tại [đây](https://github.com/belivipro9x99/themis-webinterface/releases/) (tệp có tên `themis-web-interface_v0.4.0-prerelease`)
 
 Sau khi tải xong, giải nén tệp vừa tải thành một thư mục và đặt ở vị trí tùy ý
 
@@ -356,6 +357,19 @@ Lưu đoạn mã đó với tên `testgen.py` và chạy trong thư mục `Task/
 
   Sau khi cấu hình xong, nhấn vào nút `ghi nhận` để lưu lại thay đổi.
 
+## Thêm tệp vào thư mục Public
+
+Trong thư mục `themis-web-interface\` có một thư mục có tên là `public`. Toàn bộ các tệp tin trong thư mục này (trừ 2 tệp `index.php` và `.htaccess`) đều có thể được tải xuống bởi mọi người.
+
+- Để thêm tệp, chỉ cần copy tệp đó vào thư mục `public`
+- Để xóa tệp, xóa tệp cần xóa ở trong thư mục `public`
+
+> Lưu ý: Không được xóa hai tệp `index.php` và `.htaccess` ở trong thư mục này.
+
 ## Cập nhật lên phiên bản mới
 
-*available soon*
+Sau khi tải về và giải nén phiên bản mới, thay thế các `tập tin cài đặt`/`thư mục` sau đây từ phiên bản cũ sang phiên bản mới:
+
+- Tệp: `data\config.json`
+- Tệp: `xmldb\account.xml`
+- Toàn bộ các thư mục trong thư mục: `data\problems\`

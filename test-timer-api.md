@@ -9,10 +9,10 @@
 
 | Field  | Type | Description              |
 | ------ | ---- | ------------------------ |
-| time   | int  | Thời gian (giây)         |
-| during | int  | Thời gian làm bài (giây) |
-| offset | int  | Thời gian bù (giây)      |
-| phase  | int  | Giai đoạn hiện tại       |
+| time   | number  | Thời gian (giây)         |
+| during | number  | Thời gian làm bài (giây) |
+| offset | number  | Thời gian bù (giây)      |
+| phase  | number  | Giai đoạn hiện tại       |
 
 - phase:
     - 0: Không có giới hạn thời gian làm bài (khi thời gian làm bài <= 0)

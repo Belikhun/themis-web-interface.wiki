@@ -22,8 +22,8 @@ Tải tệp lên thành công.
 
 | Field | Type | Description            |
 | ----- | ---- | ---------------------- |
-| file  | int  | Kích thước tệp tải lên |
-| max   | int  | Kích thước tối đa      |
+| file  | number  | Kích thước tệp tải lên |
+| max   | number  | Kích thước tối đa      |
 
 ### Example:
 

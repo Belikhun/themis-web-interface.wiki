@@ -9,6 +9,7 @@
         * [info](https://github.com/belivipro9x99/themis-web-interface/wiki/info-api)
         * [login](https://github.com/belivipro9x99/themis-web-interface/wiki/login-api)
         * [logout](https://github.com/belivipro9x99/themis-web-interface/wiki/logout-api)
+        * [logs](https://github.com/belivipro9x99/themis-web-interface/wiki/logs-api)
         * test
             * [logs](https://github.com/belivipro9x99/themis-web-interface/wiki/test-logs-api)
             * [rank](https://github.com/belivipro9x99/themis-web-interface/wiki/test-rank-api)

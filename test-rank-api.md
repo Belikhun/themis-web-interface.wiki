@@ -19,7 +19,7 @@
 | list     | array  | Danh sách bài  |
 | username | string | Tên người dùng |
 | name     | string | Tên            |
-| total    | int    | Tổng điểm      |
+| total    | number    | Tổng điểm      |
 
 ### Example:
 
