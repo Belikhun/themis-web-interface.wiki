@@ -11,7 +11,7 @@
 - [Cập nhật lên phiên bản mới](#cập-nhật-lên-phiên-bản-mới)
 
 
-*Lưu ý:* Đây là hướng dẫn cho phiên bản 0.4.0-prerelease
+*Lưu ý:* Đây là hướng dẫn cho phiên bản 0.4.0-release
 
 ---
 
@@ -19,7 +19,7 @@
 
 ### Windows:
 
-Bạn có thể tải trực tiếp bản có tích hợp sẵn UniServer tại [đây](https://github.com/belivipro9x99/themis-webinterface/releases/) (tệp có tên `themis-web-interface_v0.4.0-prerelease`)
+Bạn có thể tải trực tiếp bản có tích hợp sẵn UniServer tại [đây](https://github.com/belivipro9x99/themis-webinterface/releases/) (tệp có tên `themis-web-interface_v0.4.0-release`)
 
 Sau khi tải xong, giải nén tệp vừa tải thành một thư mục và đặt ở vị trí tùy ý
 
@@ -58,7 +58,7 @@ Tiến hành cài đặt Apache và PHP bằng câu lệnh:
 
 ```bash
 sudo apt-get update
-sudo apt-get install apache2 php7.3 php7.3-xml
+sudo apt-get install apache2 php php-xml
 ```
 
 Sau khi cài đặt xong, đi tới thư mục `/etc/apache2` và chỉnh sửa tệp `apache2.conf`. Ở đây mình sẽ lấy trình soạn thảo `nano` làm ví dụ:
@@ -80,7 +80,7 @@ Define THEMIS_ROOT (document root)
   ServerAdmin someone@localhost
   ServerName localhost
   ServerAlias themisweb.lan
-  DocumentRoot $(THEMIS_ROOT)
+  DocumentRoot ${THEMIS_ROOT}
 
   ErrorDocument 400 /lib/error.php
   ErrorDocument 401 /lib/error.php
@@ -93,7 +93,7 @@ Define THEMIS_ROOT (document root)
   ErrorDocument 500 /lib/error.php
   ErrorDocument 502 /lib/error.php
 
-  <Directory "$(THEMIS_ROOT)">
+  <Directory "${THEMIS_ROOT}">
     Options -Indexes
     AllowOverride All
     Order allow,deny
@@ -101,7 +101,7 @@ Define THEMIS_ROOT (document root)
     Require all granted
   </Directory>
 
-  <Directory "$(THEMIS_ROOT)/api">
+  <Directory "${THEMIS_ROOT}/api">
     Options +FollowSymLinks -Indexes
     AllowOverride All
     Order allow,deny
@@ -114,7 +114,31 @@ Define THEMIS_ROOT (document root)
     RewriteRule ^([^\.]+)$ $1.php [NC,L]
   </Directory>
 
-  <Directory "$(THEMIS_ROOT)/data/xmldb">
+  <Directory "${THEMIS_ROOT}/public">
+    Options +Indexes
+    Order allow,deny
+    Allow from all
+    Require all granted
+  </Directory>
+
+  <Directory "${THEMIS_ROOT}/data">
+    <Files "logs.json">  
+      Order Allow,Deny
+      Deny from all
+    </Files>
+
+    <Files "config.json">  
+      Order Allow,Deny
+      Deny from all
+    </Files>
+  </Directory>
+
+  <Directory "${THEMIS_ROOT}/data/xmldb">
+    Options -Indexes
+    Deny from all
+  </Directory>
+
+  <Directory "${THEMIS_ROOT}/data/problems">
     Options -Indexes
     Deny from all
   </Directory>
