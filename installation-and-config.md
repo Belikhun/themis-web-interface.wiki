@@ -48,6 +48,10 @@ Sau khi tải xong, giải nén tệp vừa tải thành một thư mục và đ
 
 > Nếu khởi động UniServer gặp lỗi vui lòng cài [Microsoft Visual C++ 2015 Redistributable](https://www.microsoft.com/en-us/download/details.aspx?id=52685) và thử lại.
 
+Lần đầu chạy Windows firewall sẽ popup lên một cửa sổ để hỏi quyền được vượt firewall. Nhấn vào `Allow access` để cho phép apache vượt qua firewall như hình dưới.
+
+<p align="center"><img  src="https://lh3.googleusercontent.com/-fE7pnB-c_dXzX2mdiRybMZHsqsbmVf9HVv1N5EOqPb4C2IByLKOhSkNdylBf6Eu8sn6E7XAuF0-z9SUM3GKR9Qnlj4Y4LJJKBkXZL8MCiX046YvuwSjw5yFkuuk7u87Dv7MUTfOJw=w2400"></p>
+
 Mở trình duyệt bất kì và đi đến `localhost:80` để kiểm tra, nếu trang web hiện ra là bạn đã thành công.
 
 Để dừng máy chủ, nháy đúp chuột vào icon chữ `U` nền xanh trên thanh biểu tượng, chọn `Stop Apache`.
@@ -156,7 +160,7 @@ Sau khi chỉnh sửa xong lưu tệp lại và sử dụng câu lệnh sau đ�
 ```bash
 sudo systemctl restart apache2
 ```
-Sau khi khởi động xong, nếu không gặp lỗi thì thử mở trình duyệt bất kỳ và đi đến `localhost:80` để thử. Nếu trang web hiện ra, bạn đã thành công.
+Sau khi khởi động xong, nếu không gặp lỗi thì truy cập đến địa chỉ của máy chủ trong trình duyệt. Nếu trang web hiện ra, bạn đã thành công.
 
 ## Kết nối tới phần mềm chấm bài Themis
 
@@ -272,6 +276,10 @@ Tệp `SUM.out` trong `test02`:
 
 Nguyên lý làm việc của tạo test tự động là sử dụng một ngôn ngữ lập trình để tạo các test với Input là các số ngẫu nhiên và qua thuật toán của đề bài đã cho để tìm ra Output từ Input ban đầu, sau đó tự động tạo thư mục cho test và ghi Input Output ra các tệp `.inp` và `.out`.
 
+Sử dụng [Tiện ích sinh test tự động](http://hoctincungthukhoa.com/index.php/ph-n-m-m/8-ti-n-ich-sinh-test-t-d-ng-cho-ph-n-m-m-ch-m-di-m-t-d-ng-themis-c-a-ts-le-minh-hoang) của `Thầy Nguyễn Tô Sơn` sẽ giúp bạn nhanh chóng tạo các test cho phần mềm Themis. Xem thêm chi tiết tại [đây](http://hoctincungthukhoa.com/index.php/ph-n-m-m/8-ti-n-ich-sinh-test-t-d-ng-cho-ph-n-m-m-ch-m-di-m-t-d-ng-themis-c-a-ts-le-minh-hoang)
+
+Hoặc tạo test tự động bằng cách viết một chương trình nhỏ:
+
 Ví dụ về tạo test của bài trên sử dụng ngôn ngữ `Python`:
 ```python
 # Hàm để lấy số ngẫu nhiên
@@ -371,8 +379,8 @@ Lưu đoạn mã đó với tên `testgen.py` và chạy trong thư mục `Task/
 
   <p align="center"><img src="https://lh3.googleusercontent.com/Pwaq2K12SCe0a4YNH-p7q6RnwfzBzxiKFjF1aLApuFDgMZIqGXiYfZzGbxktwDojxo5TmvtS7zoMK-ACht-hwJ-Q3G4A9X50raiEkEfU1iZ63QMbALWjlG1YWiuP_tfiaBvJogxHug=w2400"></p>
 
-  * Dùng luồng vào chuẩn: Input sẽ được đưa vào như nhập bình thường trong `cửa sổ dòng lệnh` (`command prompt`)
-  * Dùng luồng ra chuẩn: Output sẽ được lấy từ `cửa sổ dòng lệnh` (`command prompt`) sau khi chương trình kết thúc
+  * Dùng luồng vào chuẩn (`stdin` / `Standard input`): Input sẽ được đưa vào như nhập bình thường trong `cửa sổ dòng lệnh` (`terminal/console`)
+  * Dùng luồng ra chuẩn (`stdout` / `Standard output`): Dữ liệu in ra trong `cửa sổ dòng lệnh` (`terminal/console`) sẽ dùng làm output sau khi chương trình kết thúc
   > Với các bài yêu cầu lấy Input và Output từ tệp thì không cần phải tích 2 ô này.
   * Điểm của test: Điểm sẽ nhận được nếu test chạy đúng
   * Giới hạn thời gian: Thời gian tối đa để chương trình chạy 1 test
@@ -396,4 +404,4 @@ Sau khi tải về và giải nén phiên bản mới, thay thế các `tập ti
 
 - Tệp: `data\config.json`
 - Tệp: `xmldb\account.xml`
-- Toàn bộ các thư mục trong thư mục: `data\problems\`
+- Toàn bộ các **thư mục** trong thư mục: `data\problems\`
