@@ -63,3 +63,10 @@
   "runtime": 0.002833843231201172
 }
 ```
+
+## **HTTP/1.1 DELETE** ```/api/logs```
+
+Clear Logs
+
+* *Permission*: ```admin```
+* *Require Logged In*: ```true```

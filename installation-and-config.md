@@ -9,9 +9,10 @@
 - [Nạp danh sách bài thi và Cấu hình bài thi](#nạp-danh-sách-bài-thi-và-cấu-hình-bài-thi)
 - [Thêm tệp vào thư mục Public](#thêm-tập-vào-thư-mục-public)
 - [Cập nhật lên phiên bản mới](#cập-nhật-lên-phiên-bản-mới)
+- [Contributing](#contributing)
 
 
-*Lưu ý:* Đây là hướng dẫn cho phiên bản 0.4.0-release
+**⚠ Lưu ý:** Đây là hướng dẫn cho phiên bản 0.4.1-release
 
 ---
 
@@ -19,7 +20,7 @@
 
 ### Windows:
 
-Bạn có thể tải trực tiếp bản có tích hợp sẵn UniServer tại [đây](https://github.com/belivipro9x99/themis-webinterface/releases/) (tệp có tên `themis-web-interface_v0.4.0-release`)
+Bạn có thể tải trực tiếp bản có tích hợp sẵn UniServer tại [đây](https://github.com/belivipro9x99/themis-webinterface/releases/) (tệp có tên `themis-web-interface_v0.4.1-release`)
 
 Sau khi tải xong, giải nén tệp vừa tải thành một thư mục và đặt ở vị trí tùy ý
 
@@ -73,6 +74,7 @@ sudo nano apache2.conf
 
 Thêm các dòng sau vào tệp `apache2.conf`:
 > **Lưu ý**: Thay thế `(document root)` thành vị trí thư mục mà bạn vừa giải nén.
+
 ```conf
 # Thay thế (document root) thành vị trí thư mục bạn vừa giải nén.
 # Ví dụ:
@@ -400,8 +402,12 @@ Trong thư mục `themis-web-interface\` có một thư mục có tên là `publ
 
 ## Cập nhật lên phiên bản mới
 
+> **⚠ Lưu ý:** Sử dụng tệp cài đặt cũ có thể làm cho hệ thống hoạt động không bình thường.
+
 Sau khi tải về và giải nén phiên bản mới, thay thế các `tập tin cài đặt`/`thư mục` sau đây từ phiên bản cũ sang phiên bản mới:
 
 - Tệp: `data\config.json`
 - Tệp: `xmldb\account.xml`
 - Toàn bộ các **thư mục** trong thư mục: `data\problems\`
+
+## Contributing
