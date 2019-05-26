@@ -7,12 +7,13 @@
 
 ### Success 200:
 
-| Field  | Type | Description              |
-| ------ | ---- | ------------------------ |
-| time   | number  | Thời gian (giây)         |
-| during | number  | Thời gian làm bài (giây) |
-| offset | number  | Thời gian bù (giây)      |
-| phase  | number  | Giai đoạn hiện tại       |
+| Field  | Type   | Description                         |
+|--------|--------|-------------------------------------|
+| start  | number | Thời gian bắt đầu (UNIX Time Stamp) |
+| time   | number | Thời gian (giây)                    |
+| during | number | Thời gian làm bài (giây)            |
+| offset | number | Thời gian bù (giây)                 |
+| phase  | number | Giai đoạn hiện tại                  |
 
 - phase:
     - 0: Không có giới hạn thời gian làm bài (khi thời gian làm bài <= 0)
@@ -46,6 +47,7 @@
 	"description": "Thành công!",
 	"user": null,
 	"data": {
+		"start": 16402348092,
 		"time": 6400,
 		"during": 7200,
 		"offset": 30,
