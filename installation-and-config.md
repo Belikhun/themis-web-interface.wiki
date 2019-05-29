@@ -12,7 +12,7 @@
 - [Contributing](#contributing)
 
 
-**⚠ Lưu ý:** Đây là hướng dẫn cho phiên bản 0.4.3-release
+**⚠ Lưu ý:** Đây là hướng dẫn cho phiên bản 0.4.2-release
 
 ---
 
