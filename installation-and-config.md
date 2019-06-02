@@ -12,7 +12,7 @@
 - [Contributing](#contributing)
 
 
-**⚠ Lưu ý:** Đây là hướng dẫn cho phiên bản 0.4.2-release
+**⚠ Lưu ý:** Đây là hướng dẫn cho phiên bản 0.4.3-release
 
 ---
 
@@ -20,7 +20,7 @@
 
 ### Windows:
 
-Bạn có thể tải trực tiếp bản có tích hợp sẵn UniServer tại [đây](https://github.com/belivipro9x99/themis-webinterface/releases/) (tệp có tên `themis-web-interface_v0.4.2-release`)
+Bạn có thể tải trực tiếp bản có tích hợp sẵn UniServer tại [đây](https://github.com/belivipro9x99/themis-webinterface/releases/) (tệp có tên `themis-web-interface_v0.4.3-release`)
 
 Sau khi tải xong, giải nén tệp vừa tải thành một thư mục và đặt ở vị trí tùy ý
 
