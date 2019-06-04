@@ -9,6 +9,7 @@
 - [Nạp danh sách bài thi và Cấu hình bài thi](#nạp-danh-sách-bài-thi-và-cấu-hình-bài-thi)
 - [Thêm tệp vào thư mục Public](#thêm-tập-vào-thư-mục-public)
 - [Cập nhật lên phiên bản mới](#cập-nhật-lên-phiên-bản-mới)
+- [Một số lưu ý cho Admin](#một-số-lưu-ý-cho-admin)
 - [Contributing](#contributing)
 
 
@@ -183,6 +184,8 @@ Sau khi thay đổi xong, nhấn nút `Lưu thay đổi` ở phía dưới bản
 Khởi động phần mềm chấm `Themis`, đi tới `Thiết lập môi trường` hoặc nhấn `F11` để hiện bảng cài đặt. Chọn thư mục vừa tạo và nhấn nút `Ghi nhận`. Ví dụ như hình dưới:
 
 <p align="center"><img  src="https://lh3.googleusercontent.com/jOBQI8Q6upBp_IPDtblRkgyfOOoxtD9Cyc0oVN-Im0OeV4Yi6JP6Ac0VzLDwCXYADmGabULBV_q1XS51qdNQkKQar5eOj_iN3W9hrxuk_jQPfxAaqp9FBk_CfAXe26kNc8BxYQfiRQ=w2400"></p>
+
+Sau khi hoàn tất, bạn có thể muốn đọc qua [Một số lưu ý cho Admin](#một-số-lưu-ý-cho-admin)
 
 ### Linux:
 
@@ -410,4 +413,17 @@ Sau khi tải về và giải nén phiên bản mới, thay thế các `tập ti
 - Tệp: `xmldb\account.xml`
 - Toàn bộ các **thư mục** trong thư mục: `data\problems\`
 
+## Một số lưu ý cho Admin
+
+- Nội dung của đề bài chấp nhận mã HTML. Có thể sử dụng chức năng này để định dạng đề bài, hướng dẫn cụ thể có thể xem tại [W3S:HTML Basic](https://www.w3schools.com/html/html_basic.asp)
+- Tài khoản với `id` là `admin` sẽ có các quyền:
+  + Truy cập vào `Admin Control Panel`, `Problems Editor` và `SysLogs`
+  + Bypass kiểm tra thời gian, cho phép *xem danh sách đề bài*, *nộp bài* và *tải các tệp đính kèm có trong đề bài* kể cả khi kì thi chưa bắt đầu hoặc đã kết thúc.
+- `Ratelimit` vẫn sẽ áp dụng với tài khoản `admin`, vì vậy hãy cẩn thận khi thay đổi các thông số của ratelimit. Nếu bạn bị chặn truy cập bởi `Ratelimit` vì thay đổi sai thông số, bạn sẽ phải thay đổi thủ công trong tệp `/data/config.json`
+- Nếu gặp lỗi khi đăng nhập hoặc chỉnh sửa thông tin tài khoản, hãy kiểm tra xem **excel** hiện có đang mở tệp `account.xml` không. Nếu có hãy tắt tiến trình **excel** hiện đang mở tệp `account.xml` và thử lại. Nếu lỗi vẫn tiếp diễn, hãy gửi một báo cáo lỗi và mình sẽ cố gắng fix trong thời gian sớm nhất.
+
 ## Contributing
+
+> **⚠ Before you read the sourcecode:** This code is very hard to read/maintain, may cause some (edgy?)... Before you start digging into this sourcecode, I suggest you bring a cup of coffee, and some (uhhh...) maybe medicine too!
+
+All pull request are welcome!
