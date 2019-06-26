@@ -13,9 +13,6 @@
 	- [Một số lưu ý cho Admin](#một-số-lưu-ý-cho-admin)
 	- [Contributing](#contributing)
 
-
-**⚠ Lưu ý:** Đây là hướng dẫn cho phiên bản 0.4.3-release
-
 ---
 
 ## Tải về
