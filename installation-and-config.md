@@ -19,7 +19,7 @@
 
 ### Windows:
 
-Bạn có thể tải trực tiếp bản có tích hợp sẵn UniServer tại [đây](https://github.com/belivipro9x99/themis-webinterface/releases/) (tệp có tên `themis-web-interface_v0.4.6-release`)
+Bạn có thể tải trực tiếp bản có tích hợp sẵn UniServer tại [đây](https://github.com/belivipro9x99/themis-webinterface/releases/) (tệp có tên `themis-web-interface_v0.5.0-release`)
 
 Sau khi tải xong, giải nén tệp vừa tải thành một thư mục và đặt ở vị trí tùy ý
 
@@ -428,9 +428,3 @@ Sau khi tải về và giải nén phiên bản mới, thay thế các `tập ti
 	+ Bypass kiểm tra thời gian, cho phép *xem danh sách đề bài*, *nộp bài* và *tải các tệp đính kèm có trong đề bài* kể cả khi kì thi chưa bắt đầu hoặc đã kết thúc.
 - `Ratelimit` vẫn sẽ áp dụng với tài khoản `admin`, vì vậy hãy cẩn thận khi thay đổi các thông số của ratelimit. Nếu bạn bị chặn truy cập bởi `Ratelimit` vì thay đổi sai thông số, bạn sẽ phải thay đổi thủ công trong tệp `/data/config.json`
 - Nếu gặp lỗi khi đăng nhập hoặc chỉnh sửa thông tin tài khoản, hãy kiểm tra xem **excel** hiện có đang mở tệp `account.xml` không. Nếu có hãy tắt tiến trình **excel** hiện đang mở tệp `account.xml` và thử lại. Nếu lỗi vẫn tiếp diễn, hãy gửi một báo cáo lỗi và mình sẽ cố gắng fix trong thời gian sớm nhất.
-
-## Contributing
-
-> **⚠ Before you read the sourcecode:** Keep calm and read the code! This code is hard to read/understand. Maintain it is a nightmare. Soooo you may want to take some coffee or snack with you
-
-All pull request are welcome!

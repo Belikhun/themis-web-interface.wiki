@@ -1,7 +1,10 @@
+> **⚠ Lưu ý:** Thông tin API chưa được cập nhật lên phiên bản mới nhất (v0.5.0). Sẽ có một số thông tin sai lệch với phiên bản hiện tại.
+
 # Ví dụ sử dụng API
+
 - Một ví dụ đơn giản về cách sử dụng API của hệ thống được lưu trong thư mục ```apiexample/```.
 * Yêu cầu:
-    * Python 3.7 trở lên (chưa thử với 2.0 trở lên và  3.0 trở lên)
+    * Python 3.7 trở lên (chưa thử với 2.0 trở lên và 3.0 trở lên)
     * ```json``` package (```pip install json```)
     * ```requests``` package ([hướng dẫn cài](http://docs.python-requests.org/en/master/user/install/))
 	* ```colorama``` package (```pip install colorama```)
