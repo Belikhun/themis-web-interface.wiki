@@ -1,4 +1,4 @@
-> **⚠ Lưu ý:** Thông tin API chưa được cập nhật lên phiên bản mới nhất (v0.5.0). Sẽ có một số thông tin sai lệch với phiên bản hiện tại.
+> **⚠ Lưu ý:** Thông tin API chưa được cập nhật lên phiên bản mới nhất (v0.5.2). Sẽ có một số thông tin sai lệch với phiên bản hiện tại.
 
 # Ví dụ sử dụng API
 
