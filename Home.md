@@ -4,7 +4,7 @@
 
 Themis Web Interface là một dự án mã nguồn mở, phi lợi nhuận với mục đích chính nhằm biến việc quản lí và tổ chức các buổi học lập trình, ôn tập và tổ chức kì thi trở nên dễ dàng hơn.
 
-> Phiên bản hiện tại là 0.5.2-release
+> Phiên bản hiện tại là 0.5.3-release
 
 ## Tải về
 
@@ -20,7 +20,7 @@ Hướng dẫn sử dụng hiện có tại [đây](https://github.com/belivipro
 
 ### Phiên bản API hiện tại là: 0.4.6
 
-> **⚠ Lưu ý:** Thông tin API chưa được cập nhật lên phiên bản mới nhất (v0.5.2). Sẽ có một số thông tin sai lệch với phiên bản hiện tại.
+> **⚠ Lưu ý:** Thông tin API chưa được cập nhật lên phiên bản mới nhất (v0.5.3). Sẽ có một số thông tin sai lệch với phiên bản hiện tại.
 
 * [Getting started](https://github.com/belivipro9x99/themis-web-interface/wiki/Getting-Started-with-API)
 * [API Return code](https://github.com/belivipro9x99/themis-web-interface/wiki/api-return-code)
