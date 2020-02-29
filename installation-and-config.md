@@ -19,7 +19,7 @@
 
 ### Windows:
 
-Bạn có thể tải trực tiếp bản có tích hợp sẵn UniServer tại [đây](https://github.com/belivipro9x99/themis-webinterface/releases/) (tệp có tên `themis-web-interface_v0.5.2-release`)
+Bạn có thể tải trực tiếp bản có tích hợp sẵn UniServer tại [đây](https://github.com/belivipro9x99/themis-webinterface/releases/) (tệp có tên `themis-web-interface_v0.6.0-release`)
 
 Sau khi tải xong, giải nén tệp vừa tải thành một thư mục và đặt ở vị trí tùy ý
 
@@ -45,7 +45,7 @@ Sau khi tải xong, giải nén tệp vừa tải thành một thư mục và đ
 
 Để khởi động máy chủ, chạy tệp `UniController.exe` có trong thư mục vừa giải nén, sau đó nhấn vào nút `Start Apache` để khởi động máy chủ.
 
-> Nếu khởi động UniServer gặp lỗi vui lòng cài [Microsoft Visual C++ 2015 Redistributable](https://www.microsoft.com/en-us/download/details.aspx?id=52685) và thử lại.
+> Nếu khởi động UniServer gặp lỗi, vui lòng cài [Microsoft Visual C++ 2015 Redistributable](https://www.microsoft.com/en-us/download/details.aspx?id=52685) và thử lại.
 
 Lần đầu chạy Windows firewall sẽ popup lên một cửa sổ để hỏi quyền được vượt firewall. Nhấn vào `Allow access` để cho phép apache vượt qua firewall như hình dưới.
 
