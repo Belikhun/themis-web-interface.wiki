@@ -1,8 +1,8 @@
-> **⚠ Lưu ý:** Thông tin API chưa được cập nhật lên phiên bản mới nhất (v0.5.2). Sẽ có một số thông tin sai lệch với phiên bản hiện tại.
+> **⚠ Lưu ý:** Thông tin API chưa được cập nhật lên phiên bản mới nhất (v0.6.0). Sẽ có một số thông tin sai lệch với phiên bản hiện tại.
 
 # Ví dụ sử dụng API
 
-- Một ví dụ đơn giản về cách sử dụng API của hệ thống được lưu trong thư mục ```apiexample/```.
+- Một ví dụ đơn giản về cách sử dụng API của hệ thống được lưu trong thư mục ```public/apiExample```.
 * Yêu cầu:
     * Python 3.7 trở lên (chưa thử với 2.0 trở lên và 3.0 trở lên)
     * ```json``` package (```pip install json```)
@@ -10,9 +10,9 @@
 	* ```colorama``` package (```pip install colorama```)
 * Chạy thử:
     1. Chắc chắn rằng máy chủ đang chạy bình thường
-    2. Mở command prompt đối với windows hoặc bash đối với linux, sau đó đi tới tới thư mục ```apiexample``` (sử dụng lệnh ```cd```)
+    2. Mở command prompt đối với windows hoặc bash đối với linux, sau đó đi tới tới thư mục ```public/apiExample``` (sử dụng lệnh ```cd```)
     3. Nhập ```py main.py``` sau đó enter để chạy
-    4. Khi được yêu cầu nhập hostaddress, điền địa chỉ máy chủ vào (ví dụ như localhost, 192.168.1.101)
+    4. Khi được yêu cầu nhập hostaddress, điền địa chỉ máy chủ vào (ví dụ như `localhost`, `192.168.1.101`)
 
 # Sử dụng API
 
