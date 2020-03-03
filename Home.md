@@ -4,7 +4,7 @@
 
 Themis Web Interface là một dự án mã nguồn mở, phi lợi nhuận với mục đích chính nhằm biến việc quản lí và tổ chức các buổi học lập trình, ôn tập và tổ chức kì thi trở nên dễ dàng hơn.
 
-> Phiên bản hiện tại là 0.6.0-release
+> Phiên bản hiện tại là 0.6.0-rev1
 
 ## Tải về
 
